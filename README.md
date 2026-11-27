@@ -23,9 +23,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ### STEP-3: Create a Rectangle 
 
    1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
+   2.	Draw a 2-Point Rectangle or Center Rectangle with a length of 100 mm and a height of 50 mm.
+   3.	Type the Tab button and enter the values 100 mm and 60mm for the width and height
+   4.	Click Finish Sketch. Select Extrude, click the rectangle profile, set the distance to 30 mm
    5.	Click again to place the rectangle.
    6.	Click Finish Sketch after completing.
 
